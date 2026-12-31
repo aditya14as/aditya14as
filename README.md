@@ -23,9 +23,6 @@ brew install aditya14as/tempo/tempo
 **[Ride hailing](https://github.com/aditya14as/ride-hailing)** · Go, PostgreSQL, Redis<br>
 A ride-hailing backend with geo-based driver matching, surge pricing, idempotent APIs and live trip tracking over SSE. Includes [high-level](https://github.com/aditya14as/ride-hailing/blob/main/docs/HLD.md) and [low-level](https://github.com/aditya14as/ride-hailing/blob/main/docs/LLD.md) design docs.
 
-**[Low-level design in Java](https://github.com/aditya14as/Low-Level-System-Design-using-Java)** · Java<br>
-Worked solutions for BookMyShow, a parking lot, an elevator, car rental and more, plus the design patterns behind them.
-
 **[SpyreUp](https://github.com/aditya14as/Spyreup-Technology)** · Django, Docker, AWS<br>
 A full agency site with accounts, orders, payments and a blog. It was the only software project in the top 5 at Techzibition, IIT Roorkee.
 
