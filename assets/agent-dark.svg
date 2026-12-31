@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 212" width="844" height="212" role="img" aria-labelledby="t">
+<title id="t">Sudarshan's path from bug to pull request: bug report from Slack, plan, human approval, code in a git worktree, checks, staging deploy, Playwright screenshots, draft PR</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;text-anchor:middle}
+.h{font-size:20px;font-weight:600;fill:#f0f6fc} .s{font-size:15px;fill:#9198a1}
+.w{fill:none;stroke:#59636e;stroke-width:2}
+.r{fill:none;stroke:#e3b341;stroke-width:3;stroke-linecap:round;stroke-dasharray:36 1934;stroke-dashoffset:36;animation:go 7s linear infinite}
+@keyframes go{to{stroke-dashoffset:-1934}}
+@media (prefers-reduced-motion:reduce){.r{animation:none;opacity:0}}
+</style>
+<path class="w" d="M182 39H662 M752 76V106H92V136 M182 173H662"/>
+<path class="r" d="M182 39H752V106H92V173H662"/>
+<rect x="2" y="2" width="180" height="74" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text class="h" x="92" y="35">Bug report</text><text class="s" x="92" y="58">from Slack</text>
+<rect x="222" y="2" width="180" height="74" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text class="h" x="312" y="35">Plan</text><text class="s" x="312" y="58">written by the agent</text>
+<rect x="442" y="2" width="180" height="74" rx="10" fill="#33270a" stroke="#d29922" stroke-width="2"/><text class="h" x="532" y="35">Approval</text><text class="s" x="532" y="58" style="fill:#e3b341">by a human</text>
+<rect x="662" y="2" width="180" height="74" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text class="h" x="752" y="35">Code</text><text class="s" x="752" y="58">in a git worktree</text>
+<rect x="2" y="136" width="180" height="74" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text class="h" x="92" y="169">Checks</text><text class="s" x="92" y="192">run on the change</text>
+<rect x="222" y="136" width="180" height="74" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text class="h" x="312" y="169">Staging</text><text class="s" x="312" y="192">deployed to test</text>
+<rect x="442" y="136" width="180" height="74" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text class="h" x="532" y="169">Screenshots</text><text class="s" x="532" y="192">with Playwright</text>
+<rect x="662" y="136" width="180" height="74" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.5"/><text class="h" x="752" y="169">Draft PR</text><text class="s" x="752" y="192">ready for review</text>
+</svg>
