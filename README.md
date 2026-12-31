@@ -8,10 +8,10 @@ Backend and AI engineer with about 4 years at product startups. I'm an SDE II at
 
 <p>
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/agent-narrow-dark.svg">
-  <source media="(max-width: 640px)" srcset="assets/agent-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
-  <img src="assets/agent-light.svg" width="100%" alt="How Sudarshan works. A request comes in from Slack or Ivy Hub and goes through a role check. Read-only users can ask business questions, answered with RAG, text-to-SQL or a CSV export. Developers can also change code: the agent writes a plan, a person approves it, then it codes in a git worktree, runs checks, deploys to staging, takes Playwright screenshots and opens a draft PR. The harness is built on Claude Code and LangGraph, with state checkpointed in SQLite.">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/sudarshan-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/sudarshan-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sudarshan-dark.svg">
+  <img src="assets/sudarshan-light.svg" width="100%" alt="How Sudarshan works. A request comes in from Slack or Ivy Hub and goes through a role check. Read-only users can ask business questions, answered with RAG, text-to-SQL or a CSV export. Developers can also change code: the agent writes a plan, a person approves it, then it codes in a git worktree, runs checks, deploys to staging, takes Playwright screenshots and opens a draft PR. The harness is built on Claude Code and LangGraph, with state checkpointed in SQLite.">
 </picture>
 </p>
 
