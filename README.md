@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(max-width: 640px)" srcset="assets/fetch-narrow.svg">
   <img src="assets/fetch.svg" width="100%" alt="aditya@bangalore, next to a spinning ASCII wheel. Work: SDE II at Ivy Homes (YC S21). Uptime: since Feb 2023. Langs: Python, Go, SQL, Java, Swift. Web: FastAPI, Django, Fiber, Next.js. Data: Postgres, PostGIS, Redis, Pub/Sub. Infra: GCP, AWS, Docker, Kubernetes. Agents: LangGraph, Claude Code.">
 </picture>
+</p>
 
 The wheel is Sudarshan, an agent I built at [Ivy Homes](https://ivy.homes/). Someone reports a bug in Slack, and about 30 minutes later there's a draft PR. Roughly:
 
