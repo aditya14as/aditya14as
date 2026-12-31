@@ -1,30 +1,59 @@
+### I build backends, and AI agents that ship code.
+
+Backend and AI engineer with about 4 years at product startups. I'm an SDE II at [Ivy Homes](https://ivy.homes/) (YC S21) in Bangalore. I work mostly in Python, FastAPI, Go and PostgreSQL, with Next.js when a service needs a screen on top.
+
+## What I'm working on
+
+**Sudarshan, an AI agent that fixes bugs.** Someone reports a bug in Slack, and about 30 minutes later there's a tested draft PR ready for review. It writes no code until a person approves its plan. I built the harness around it with Claude Code and LangGraph, and it has shipped 200+ changes so far.
+
 <p>
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/fetch-narrow.svg">
-  <img src="assets/fetch.svg" width="100%" alt="aditya@bangalore, next to a spinning ASCII wheel. Work: SDE II at Ivy Homes (YC S21). Uptime: since Feb 2023. Langs: Python, Go, SQL, Java, Swift. Web: FastAPI, Django, Fiber, Next.js. Data: Postgres, PostGIS, Redis, Pub/Sub. Infra: GCP, AWS, Docker, Kubernetes. Agents: LangGraph, Claude Code.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
+  <img src="assets/agent-light.svg" width="100%" alt="Sudarshan's path from bug to pull request: bug report from Slack, plan, human approval, code in a git worktree, checks, staging deploy, Playwright screenshots, draft PR">
 </picture>
 </p>
 
-The wheel is Sudarshan, an agent I built at [Ivy Homes](https://ivy.homes/). Someone reports a bug in Slack, and about 30 minutes later there's a draft PR. Roughly:
+## Experience
 
-```python
-async def sudarshan(bug):
-    plan = await agent.plan(bug)
-    if not await human.approves(plan):
-        return  # no yes, no code
+**Ivy Homes, SDE II**<br>
+Nov 2024 to now. A startup that buys and sells apartments. I joined as SDE I and was promoted in 17 months.
 
-    tree = git.worktree()
-    await agent.code(plan, tree)
-    await checks.run(tree)
-    url = await staging.deploy(tree)
-    shots = await playwright.snap(url)
-    return github.draft_pr(tree, shots)
+- **Pricing engine:** works out what to pay for an apartment. Pricing a home went from 2 days to 15 minutes.
+- **Property records:** one trusted record of each apartment complex, built on PostGIS. It covers 1,000+ complexes and is re-checked every night.
+- **Data pipeline:** uses Pub/Sub and LLMs to unify 1B+ property records.
+- **API performance:** cut latency by 98% with Redis caching.
+
+**Nucash Money, Backend Engineer**<br>
+Feb 2023 to Oct 2024. A neobanking startup.
+
+- **Loans over chat:** led 4 engineers building a service that works across several lenders and pays out in 30 minutes.
+- **Digital gold and rewards:** built the gold trading service on TimescaleDB and the rewards service on AWS SNS/SQS.
+- **Cloud costs:** cut the AWS bill by 24% with no downtime.
+
+## Projects
+
+**[Tempo](https://github.com/aditya14as/tempo)**, in Swift<br>
+A Mac menu bar app that shows how far you are through your work day. It also handles window switching, clipboard history, keep-awake and a file shelf, so it replaces four apps. It uses 24 MB of memory where they use 219 MB ([benchmark](https://github.com/aditya14as/tempo#benchmark)).
+
+```sh
+brew install aditya14as/tempo/tempo
 ```
 
-Other things I've made:
+**[Ride hailing](https://github.com/aditya14as/ride-hailing)**, in Go, PostgreSQL and Redis<br>
+A backend that matches riders to the nearest drivers, with surge pricing, idempotent APIs and live trip tracking. The [high-level](https://github.com/aditya14as/ride-hailing/blob/main/docs/HLD.md) and [low-level](https://github.com/aditya14as/ride-hailing/blob/main/docs/LLD.md) designs are written up in the repo.
 
-- [**tempo**](https://github.com/aditya14as/tempo): a Mac menu bar app in Swift that replaces four others, in 24 MB of RAM instead of 219 ([benchmark](https://github.com/aditya14as/tempo#benchmark)). `brew install aditya14as/tempo/tempo`
-- [**ride-hailing**](https://github.com/aditya14as/ride-hailing): nearest-driver matching, surge pricing and live trip tracking in Go, Postgres and Redis. The [HLD](https://github.com/aditya14as/ride-hailing/blob/main/docs/HLD.md) and [LLD](https://github.com/aditya14as/ride-hailing/blob/main/docs/LLD.md) are in the repo.
-- [**spyreup**](https://github.com/aditya14as/Spyreup-Technology): a Django site from college. The only software project in the top 5 at Techzibition, IIT Roorkee.
+**[SpyreUp](https://github.com/aditya14as/Spyreup-Technology)**, in Django<br>
+An agency website with accounts, orders, payments and a blog. It was the only software project in the top 5 at Techzibition, IIT Roorkee.
 
-I sometimes write things down, like [loading a CSV into a database with concurrency in Go](https://medium.com/@likeadityakumar/migrating-contacts-from-csv-to-database-with-concurrency-in-go-9f0101e1e44c) and [exploring gold prices with TimescaleDB](https://medium.com/@likeadityakumar/exploring-historical-gold-prices-with-timescaledb-b1b36237e496).
+## Tools I use
+
+**Languages:** Python, Go, Java, JavaScript, SQL, C++<br>
+**AI:** LangGraph, LangChain, Claude Code, OpenAI and Anthropic APIs, RAG<br>
+**Backend:** FastAPI, Django, Fiber, Express, gRPC, Next.js, React<br>
+**Data:** PostgreSQL, PostGIS, Redis, TimescaleDB, GCP Pub/Sub, AWS SNS/SQS<br>
+**Infra:** GCP, AWS, Docker, Kubernetes, Helm, Nginx, n8n
+
+## Writing
+
+- [Migrating contacts from CSV to database with concurrency in Go](https://medium.com/@likeadityakumar/migrating-contacts-from-csv-to-database-with-concurrency-in-go-9f0101e1e44c)
+- [Exploring historical gold prices with TimescaleDB](https://medium.com/@likeadityakumar/exploring-historical-gold-prices-with-timescaledb-b1b36237e496)
