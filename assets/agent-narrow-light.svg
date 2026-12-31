@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1040" width="400" height="1040" role="img"><title>How Sudarshan works. A request comes in from Slack or Ivy Hub and goes through a role check. Read-only users can ask business questions, answered with RAG, text-to-SQL or a CSV export. Developers can also change code: the agent writes a plan, a person approves it, then it codes in a git worktree, runs checks, deploys to staging, takes Playwright screenshots and opens a draft PR. The harness is built on Claude Code and LangGraph, with state checkpointed in SQLite.</title><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
+<rect x="2" y="2" width="396" height="70" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="18" y="31" font-size="18" font-weight="600" fill="#1f2328" text-anchor="start">Request</text>
+<text x="18" y="54" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">from Slack or Ivy Hub</text>
+<path d="M200 72L200 90" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M200 96L195.5 88.0L204.5 88.0Z" fill="#818b98"/>
+<rect x="2" y="96" width="396" height="96" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="18" y="125" font-size="18" font-weight="600" fill="#1f2328" text-anchor="start">Role check</text>
+<text x="18" y="152" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start">Read-only</text>
+<text x="110" y="152" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">can ask questions</text>
+<text x="18" y="176" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start">Developer</text>
+<text x="110" y="176" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">can also change code, review PRs</text>
+<path d="M200 192L200 210" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M200 216L195.5 208.0L204.5 208.0Z" fill="#818b98"/>
+<rect x="2" y="216" width="396" height="206" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="18" y="246" font-size="18" font-weight="600" fill="#1f2328" text-anchor="start">Business questions</text>
+<text x="382" y="246" font-size="15" font-weight="400" fill="#59636e" text-anchor="end">everyone</text>
+<rect x="18" y="262" width="116" height="66" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="76.0" y="292.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">RAG</text>
+<text x="76.0" y="311.0" font-size="14" font-weight="400" fill="#59636e" text-anchor="middle">finds context</text>
+<rect x="142" y="262" width="116" height="66" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="200.0" y="292.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Text-to-SQL</text>
+<text x="200.0" y="311.0" font-size="14" font-weight="400" fill="#59636e" text-anchor="middle">queries data</text>
+<rect x="266" y="262" width="116" height="66" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="324.0" y="292.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">CSV export</text>
+<text x="324.0" y="311.0" font-size="14" font-weight="400" fill="#59636e" text-anchor="middle">to download</text>
+<path d="M200 328L200 348" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M200 354L195.5 346.0L204.5 346.0Z" fill="#818b98"/>
+<rect x="18" y="354" width="364" height="50" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.75"/>
+<text x="32" y="384.5" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Answer</text>
+<text x="368" y="384.0" font-size="14" font-weight="400" fill="#116329" text-anchor="end">where they asked</text>
+<rect x="2" y="438" width="396" height="490" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="18" y="468" font-size="18" font-weight="600" fill="#1f2328" text-anchor="start">Code changes</text>
+<text x="382" y="468" font-size="15" font-weight="400" fill="#59636e" text-anchor="end">developers only</text>
+<text x="18" y="491" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">about 30 minutes from bug to draft PR</text>
+<rect x="18" y="510" width="364" height="42" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="32" y="536.5" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Plan</text>
+<text x="368" y="536.0" font-size="14" font-weight="400" fill="#59636e" text-anchor="end">by the agent</text>
+<rect x="18" y="570" width="364" height="42" rx="6" fill="#fff8c5" stroke="#bf8700" stroke-width="1.75"/>
+<text x="32" y="596.5" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Approval</text>
+<text x="368" y="596.0" font-size="14" font-weight="400" fill="#7d4e00" text-anchor="end">by a person</text>
+<path d="M200 552L200 564" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M200 570L195.5 562.0L204.5 562.0Z" fill="#818b98"/>
+<rect x="18" y="630" width="364" height="42" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="32" y="656.5" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Code</text>
+<text x="368" y="656.0" font-size="14" font-weight="400" fill="#59636e" text-anchor="end">in a git worktree</text>
+<path d="M200 612L200 624" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M200 630L195.5 622.0L204.5 622.0Z" fill="#818b98"/>
+<rect x="18" y="690" width="364" height="42" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="32" y="716.5" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Checks</text>
+<text x="368" y="716.0" font-size="14" font-weight="400" fill="#59636e" text-anchor="end">on the change</text>
+<path d="M200 672L200 684" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M200 690L195.5 682.0L204.5 682.0Z" fill="#818b98"/>
+<rect x="18" y="750" width="364" height="42" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="32" y="776.5" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Staging deploy</text>
+<text x="368" y="776.0" font-size="14" font-weight="400" fill="#59636e" text-anchor="end">a live copy to try</text>
+<path d="M200 732L200 744" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M200 750L195.5 742.0L204.5 742.0Z" fill="#818b98"/>
+<rect x="18" y="810" width="364" height="42" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="32" y="836.5" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Screenshots</text>
+<text x="368" y="836.0" font-size="14" font-weight="400" fill="#59636e" text-anchor="end">taken with Playwright</text>
+<path d="M200 792L200 804" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M200 810L195.5 802.0L204.5 802.0Z" fill="#818b98"/>
+<rect x="18" y="870" width="364" height="42" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.75"/>
+<text x="32" y="896.5" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start">Draft PR</text>
+<text x="368" y="896.0" font-size="14" font-weight="400" fill="#116329" text-anchor="end">ready for review</text>
+<path d="M200 852L200 864" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M200 870L195.5 862.0L204.5 862.0Z" fill="#818b98"/>
+<rect x="2" y="944" width="396" height="94" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="18" y="974" font-size="18" font-weight="600" fill="#1f2328" text-anchor="start">Agent harness</text>
+<text x="18" y="998" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">Claude Code and LangGraph,</text>
+<text x="18" y="1019" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">with state checkpointed in SQLite</text>
+</svg>

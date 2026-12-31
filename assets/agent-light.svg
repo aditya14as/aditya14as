@@ -1,17 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 212" width="844" height="212" role="img" aria-labelledby="t">
-<title id="t">Sudarshan's path from bug to pull request: bug report from Slack, plan, human approval, code in a git worktree, checks, staging deploy, Playwright screenshots, draft PR</title>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;text-anchor:middle}
-.h{font-size:20px;font-weight:600;fill:#1f2328} .s{font-size:15px;fill:#59636e}
-.w{fill:none;stroke:#aeb8c2;stroke-width:2}
-</style>
-<path class="w" d="M182 39H662 M752 76V106H92V136 M182 173H662"/>
-<rect x="2" y="2" width="180" height="74" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="h" x="92" y="35">Bug report</text><text class="s" x="92" y="58">from Slack</text>
-<rect x="222" y="2" width="180" height="74" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="h" x="312" y="35">Plan</text><text class="s" x="312" y="58">written by the agent</text>
-<rect x="442" y="2" width="180" height="74" rx="10" fill="#fff1cf" stroke="#bf8700" stroke-width="2"/><text class="h" x="532" y="35">Approval</text><text class="s" x="532" y="58" style="fill:#6b4c00">by a human</text>
-<rect x="662" y="2" width="180" height="74" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="h" x="752" y="35">Code</text><text class="s" x="752" y="58">in a git worktree</text>
-<rect x="2" y="136" width="180" height="74" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="h" x="92" y="169">Checks</text><text class="s" x="92" y="192">run on the change</text>
-<rect x="222" y="136" width="180" height="74" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="h" x="312" y="169">Staging</text><text class="s" x="312" y="192">deployed to test</text>
-<rect x="442" y="136" width="180" height="74" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="h" x="532" y="169">Screenshots</text><text class="s" x="532" y="192">with Playwright</text>
-<rect x="662" y="136" width="180" height="74" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/><text class="h" x="752" y="169">Draft PR</text><text class="s" x="752" y="192">ready for review</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 470" width="844" height="470" role="img"><title>How Sudarshan works. A request comes in from Slack or Ivy Hub and goes through a role check. Read-only users can ask business questions, answered with RAG, text-to-SQL or a CSV export. Developers can also change code: the agent writes a plan, a person approves it, then it codes in a git worktree, runs checks, deploys to staging, takes Playwright screenshots and opens a draft PR. The harness is built on Claude Code and LangGraph, with state checkpointed in SQLite.</title><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
+<rect x="2" y="2" width="172" height="142" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="18" y="32" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Request</text>
+<text x="18" y="60" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">From Slack or Ivy Hub:</text>
+<text x="18" y="81" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">a question, a bug</text>
+<text x="18" y="102" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">or a PR to review</text>
+<path d="M88 144L88 172" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M88 178L83.5 170.0L92.5 170.0Z" fill="#818b98"/>
+<rect x="2" y="178" width="172" height="222" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="18" y="208" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Role check</text>
+<text x="18" y="244" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">Read-only</text>
+<text x="18" y="264" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">can ask questions</text>
+<text x="18" y="312" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">Developer</text>
+<text x="18" y="332" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">can also change code</text>
+<text x="18" y="352" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">and review PRs</text>
+<rect x="214" y="2" width="628" height="142" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="228" y="32" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Business questions</text>
+<rect x="228" y="52" width="142" height="72" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="299.0" y="85.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">RAG</text>
+<text x="299.0" y="104.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">finds the context</text>
+<rect x="378" y="52" width="142" height="72" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="449.0" y="85.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Text-to-SQL</text>
+<text x="449.0" y="104.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">queries the data</text>
+<rect x="528" y="52" width="142" height="72" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="599.0" y="85.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">CSV export</text>
+<text x="599.0" y="104.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">data to download</text>
+<path d="M670 88L696 88" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M702 88L694.0 83.5L694.0 92.5Z" fill="#818b98"/>
+<rect x="702" y="52" width="126" height="72" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.75"/>
+<text x="765.0" y="85.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Answer</text>
+<text x="765.0" y="104.0" font-size="13" font-weight="400" fill="#116329" text-anchor="middle">where they asked</text>
+<path d="M174 240L194 240L194 88L208 88" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M214 88L206.0 83.5L206.0 92.5Z" fill="#818b98"/>
+<rect x="214" y="178" width="628" height="222" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="228" y="208" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Code changes</text>
+<text x="828" y="208" font-size="14" font-weight="400" fill="#59636e" text-anchor="end">about 30 minutes from bug to draft PR</text>
+<rect x="228" y="226" width="129" height="64" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="292.5" y="255.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Plan</text>
+<text x="292.5" y="274.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">by the agent</text>
+<rect x="385" y="226" width="129" height="64" rx="6" fill="#fff8c5" stroke="#bf8700" stroke-width="1.75"/>
+<text x="449.5" y="255.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Approval</text>
+<text x="449.5" y="274.0" font-size="13" font-weight="400" fill="#7d4e00" text-anchor="middle">by a person</text>
+<path d="M357 258L379 258" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M385 258L377.0 253.5L377.0 262.5Z" fill="#818b98"/>
+<rect x="542" y="226" width="129" height="64" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="606.5" y="255.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Code</text>
+<text x="606.5" y="274.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">in a git worktree</text>
+<path d="M514 258L536 258" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M542 258L534.0 253.5L534.0 262.5Z" fill="#818b98"/>
+<rect x="699" y="226" width="129" height="64" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="763.5" y="255.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Checks</text>
+<text x="763.5" y="274.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">on the change</text>
+<path d="M671 258L693 258" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M699 258L691.0 253.5L691.0 262.5Z" fill="#818b98"/>
+<path d="M763.5 290L763.5 304.0L318.6666666666667 304.0L318.6666666666667 312" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M318.6666666666667 318L314.1666666666667 310.0L323.1666666666667 310.0Z" fill="#818b98"/>
+<rect x="228.0" y="318" width="181.33333333333334" height="64" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="318.6666666666667" y="347.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Staging deploy</text>
+<text x="318.6666666666667" y="366.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">a live copy to try</text>
+<rect x="437.33333333333337" y="318" width="181.33333333333334" height="64" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="528.0" y="347.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Screenshots</text>
+<text x="528.0" y="366.0" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle">taken with Playwright</text>
+<path d="M409.33333333333337 350L431.33333333333337 350" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M437.33333333333337 350L429.33333333333337 345.5L429.33333333333337 354.5Z" fill="#818b98"/>
+<rect x="646.6666666666667" y="318" width="181.33333333333334" height="64" rx="6" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.75"/>
+<text x="737.3333333333334" y="347.0" font-size="16" font-weight="600" fill="#1f2328" text-anchor="middle">Draft PR</text>
+<text x="737.3333333333334" y="366.0" font-size="13" font-weight="400" fill="#116329" text-anchor="middle">ready for review</text>
+<path d="M618.6666666666667 350L640.6666666666667 350" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M646.6666666666667 350L638.6666666666667 345.5L638.6666666666667 354.5Z" fill="#818b98"/>
+<path d="M174 308L208 308" fill="none" stroke="#818b98" stroke-width="1.75" stroke-linejoin="round"/><path d="M214 308L206.0 303.5L206.0 312.5Z" fill="#818b98"/>
+<rect x="2" y="418" width="840" height="48" rx="6" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.25"/>
+<text x="18" y="448" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Agent harness</text>
+<text x="228" y="447.5" font-size="14.5" font-weight="400" fill="#59636e" text-anchor="start">Claude Code and LangGraph, with state checkpointed in SQLite</text>
 </svg>

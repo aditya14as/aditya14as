@@ -4,12 +4,14 @@ Backend and AI engineer with about 4 years at product startups. I'm an SDE II at
 
 ## What I'm working on
 
-**Sudarshan, an AI agent that fixes bugs.** Someone reports a bug in Slack, and about 30 minutes later there's a tested draft PR ready for review. It writes no code until a person approves its plan. I built the harness around it with Claude Code and LangGraph, and it has shipped 200+ changes so far.
+**Sudarshan, an AI agent that answers questions and fixes bugs.** It works from Slack and Ivy Hub. Ask it a business question and it finds the answer. Report a bug, and about 30 minutes later there's a tested draft PR, but it writes no code until a person approves its plan. I built the harness it runs on. It handles about 100 queries a day and has shipped 200+ changes so far.
 
 <p>
 <picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/agent-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/agent-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.svg">
-  <img src="assets/agent-light.svg" width="100%" alt="Sudarshan's path from bug to pull request: bug report from Slack, plan, human approval, code in a git worktree, checks, staging deploy, Playwright screenshots, draft PR">
+  <img src="assets/agent-light.svg" width="100%" alt="How Sudarshan works. A request comes in from Slack or Ivy Hub and goes through a role check. Read-only users can ask business questions, answered with RAG, text-to-SQL or a CSV export. Developers can also change code: the agent writes a plan, a person approves it, then it codes in a git worktree, runs checks, deploys to staging, takes Playwright screenshots and opens a draft PR. The harness is built on Claude Code and LangGraph, with state checkpointed in SQLite.">
 </picture>
 </p>
 
